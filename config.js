@@ -1,0 +1,1 @@
+window.APP_CONFIG={GOOGLE_CLIENT_ID:"738034607080-nh23r9v7s9dgd1paka8qnppljlu0qcsa.apps.googleusercontent.com"};
